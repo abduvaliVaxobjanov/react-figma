@@ -1,0 +1,46 @@
+.scnWelcome {
+    background: url(../../assets/blue.png);
+    
+    height: 520.5px;
+    
+}
+.welcome {
+    color:  #FFFFFF;
+    padding: 125px 45px 40px;
+    text-align: center;
+}
+.welcome h3 {
+    font-size: 32px;
+    
+}
+
+.register {
+    background-color: #FFFFFF;
+    border-radius: 15px ;
+    width: 300px;
+    padding: 10px 100px;
+    
+    
+
+}
+
+.btns button{
+    width: 75px;
+    height: 75px;
+    border: 1px solid #E2E8F0;
+    padding: 10px 10px;
+    background: none;
+    border-radius: 15px;
+}
+
+.register input {
+    border-radius: 15px ;
+    border: 1px solid #A0AEC0;
+    padding: 15.25px 20px ;
+    width:  300px;
+    height: 20px;
+}
+
+
+
+
